@@ -47,7 +47,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: "25"
+          java-version: "27"
 
       - uses: actions/setup-node@v4
         with:
@@ -59,7 +59,7 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: "9.7.1"
+          gradle-version: "9.9.4"
 
       - name: Validate and publish canonical architecture tests locally
         working-directory: Tavall-Architecture-Tests
