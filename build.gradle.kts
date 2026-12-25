@@ -8,7 +8,7 @@ group = "org.tavall.life"
 version = "0.2.0-SNAPSHOT"
 
 java {
-    toolchain.languageVersion = JavaLanguageVersion.of(25)
+    toolchain.languageVersion = JavaLanguageVersion.of(27)
 }
 
 repositories {

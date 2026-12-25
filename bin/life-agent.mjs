@@ -58,9 +58,9 @@ const javaExecutable = () => process.env.JAVA_HOME?.trim()
 
 const assertJava = () => {
   const result = spawnSync(javaExecutable(), ['-version'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], windowsHide: true })
-  if (result.error || result.status !== 0) throw new Error('Java 25 or newer is required to run the Java Life Agent backend.')
+  if (result.error || result.status !== 0) throw new Error('Java 27 or newer is required to run the Java Life Agent backend.')
   const version = `${result.stdout ?? ''}\n${result.stderr ?? ''}`.match(/version\s+"?(\d+)/i)?.[1]
-  if (!version || Number(version) < 25) throw new Error(`Java 25 or newer is required; detected Java ${version ?? 'unknown'}.`)
+  if (!version || Number(version) < 27) throw new Error(`Java 27 or newer is required; detected Java ${version ?? 'unknown'}.`)
 }
 
 const doctor = () => {
